@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif: "Cormorant Garamond", Georgia, serif;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
+
+  body {
+    background-color: #faf9f6;
+    color: #0f172a;
+    overflow-x: hidden;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Subtle architectural wood slat pattern echoing the Central clinic reception wall */
+.bg-clinic-slats {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(176, 141, 87, 0.06) 0px,
+    rgba(176, 141, 87, 0.06) 1px,
+    transparent 1px,
+    transparent 24px
+  );
+}
+
+/* Soft diagnostic grid background */
+.bg-clinical-grid {
+  background-image:
+    linear-gradient(to right, rgba(11, 79, 92, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 79, 92, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Hide scrollbar for horizontal pills on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

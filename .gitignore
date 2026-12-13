@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local deployment metadata
+.vercel/
+
+# OS & editor files
+.DS_Store
+*.local
+.env
+.env.*
